@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do not press</title>
+<link rel="stylesheet" href="style.css">
+
+<main id="map" aria-label="Map">
+  <button id="button">PRESS</button>
+  <p id="message" aria-live="polite">Please don't press the button.</p>
+  <p id="instructions">Click the map to drop a treat. The button will jump on it.</p>
+  <p id="counter" aria-live="polite">Treats left: 3</p>
+  <button id="call-police" type="button" disabled>Call the police</button>
+  <span id="police" aria-label="Police car" hidden>🚓</span>
+  <span id="treat" aria-label="Treat" hidden>🍪</span>
+</main>
+
+<section id="prison" aria-labelledby="prison-title" hidden>
+  <h1 id="prison-title">Button jail</h1>
+  <p id="prison-message" aria-live="polite">The button is in jail. Click it to win!</p>
+  <div id="prison-cell" class="prison-cell" aria-label="Prison cell">
+    <div class="cell-bars" aria-hidden="true"></div>
+  </div>
+</section>
+
+<script src="button.js"></script>
+</html>
